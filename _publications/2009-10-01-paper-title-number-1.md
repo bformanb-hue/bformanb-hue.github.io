@@ -1,5 +1,5 @@
 ---
-title: "Permutation-Based Testing of Topic Co-occurrence: A Network Analysis of Reddit Debates on DOGE, Tariffs, and the Big Beautiful Bill"
+title: 'Permutation-Based Testing of Topic Co-occurrence: A Network Analysis of Reddit Debates on DOGE, Tariffs, and the Big Beautiful Bill'
 collection: publications
 category: manuscripts
 permalink: /publication/permutation_reddit
