@@ -23,6 +23,9 @@ main:
 #  - title: "Blog Posts"
 #    url: /year-archive/
 
+  - title: "Working Papers"
+    url: /workingpapers/
+  
   - title: "Data"
     url: /data/
 
