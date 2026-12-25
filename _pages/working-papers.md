@@ -7,12 +7,19 @@ author_profile: true
 
 {% include base_path %}
 
-## Paper Title One
+## Freezing the Fourth Estate? Trump''s Lawsuit and Emotional Tone in the American Press
 
-with Ines Levin
+advised by Ines Levin
 
-- [Draft (PDF)](/files/paper-one-draft.pdf)
+- [Draft (PDF)](/files/freezingFourthEstate.pdf)
 
-## Paper Title Two
+## Topic Model Comparison of Political YouTube Influencers to Traditional News
 
-- [Draft (PDF)](/files/paper-one-draft.pdf)
+advised by Sabina Tomkins
+
+- [Draft (PDF)](/files/topics_YouTube.pdf)
+
+## Civil Service Popularity and Restrictive Policy in the European COVID-19 Response
+
+- [Draft (PDF)](/files/Civil_Service_Popularity_forWebsite.pdf)
+
