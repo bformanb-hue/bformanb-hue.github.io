@@ -1,14 +1,11 @@
 ---
-title: "Paper Title Number 1"
+title: "Permutation-Based Testing of Topic Co-occurrence: A Network Analysis of Reddit Debates on DOGE, Tariffs, and the Big Beautiful Bill"
 collection: publications
 category: manuscripts
-permalink: /publication/2009-10-01-paper-title-number-1
-excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
-date: 2009-10-01
-venue: 'Journal 1'
-slidesurl: 'https://academicpages.github.io/files/slides1.pdf'
-paperurl: 'https://academicpages.github.io/files/paper1.pdf'
-bibtexurl: 'https://academicpages.github.io/files/bibtex1.bib'
-citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
+permalink: /publication/permutation_reddit
+excerpt: 'We study how policy arguments are structured in Reddit discussions of three initiatives from the early period of Trump's second presidency: the Department of Government Efficiency, the Liberation Day Tariffs, and the Big Beautiful Bill. We identify recurring policy considerations using a dictionary-based approach that is validated through manual coding and applied to full-text submissions. To distinguish meaningful associations from chance, we use a permutation-based test that compares observed co-occurrence counts for each pair of considerations to counts from randomly shuffled data with the same overall frequencies. From the pairs that pass this test, we build networks for each policy and describe their main features, including central topics, clusters of related considerations, and bridge topics that link clusters. The results show that the three debates have different argument structures and illustrate a simple way to add statistical testing to topic co-occurrence analysis.'
+date: 2026-05-25
+venue: 'International AAAI Conference on Web and Social Media'
+citation: 'Forman-Barzilai, B., & Levin, I. (2026). Permutation-Based Testing of Topic Co-occurrence: A Network Analysis of Reddit Debates on DOGE, Tariffs, and the Big Beautiful Bill. Proceedings of the International AAAI Conference on Web and Social Media, 20(1), 804–825. https://doi.org/10.1609/icwsm.v20i1.42668'
 ---
 The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above "citation" field will automatically be included below this section in a smaller font.
