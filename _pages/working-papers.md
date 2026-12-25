@@ -7,7 +7,7 @@ author_profile: true
 
 {% include base_path %}
 
-## Freezing the Fourth Estate? Trump''s Lawsuit and Emotional Tone in the American Press
+## Freezing the Fourth Estate? Trumps Lawsuits and Emotional Tone in the American Press
 
 advised by Ines Levin
 
