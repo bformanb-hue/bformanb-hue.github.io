@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Political Accountability in the Digital Age"
+title: "Democratic Accountability in the Digital Age"
 author_profile: true
 redirect_from: 
   - /about/
